@@ -1,0 +1,12 @@
+src/main.c
+src/get_size.c
+src/free_2d_array.c
+src/my_str_cut.c
+src/my_strlen.c
+src/print_tail.c
+src/my_putchar.c
+src/my_putstr.c
+src/my_getnbr.c
+src/my_str_isnum.c
+src/my_strcmp.c
+src/parameters_parsing.c
